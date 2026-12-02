@@ -1,0 +1,46 @@
+{
+  "version": 3,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 21,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "vs2022",
+      "displayName": "Visual Studio 2022 · x64",
+      "description": "Genera la solución de Visual Studio 2022 para x64.",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Release"
+      }
+    },
+    {
+      "name": "ninja-release",
+      "displayName": "Ninja · Release",
+      "description": "Compilación Release con Ninja (requiere entorno de VS).",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/ninja",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "vs2022-release",
+      "displayName": "Compilar Release (VS 2022)",
+      "configurePreset": "vs2022",
+      "configuration": "Release",
+      "jobs": 8
+    },
+    {
+      "name": "ninja-release",
+      "displayName": "Compilar Release (Ninja)",
+      "configurePreset": "ninja-release",
+      "jobs": 8
+    }
+  ]
+}

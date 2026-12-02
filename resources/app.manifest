@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+  <!--
+    Unified embebe este archivo desde resources/app.rc (1 RT_MANIFEST).
+    CMake enlaza con /MANIFEST:NO: sin este recurso el proceso cargaria
+    comctl32 v5.82 e InitCommonControlsEx(ICC_STANDARD_CLASSES) fallaria.
+
+    NO se declara DPI aqui a proposito: la consciencia Per-Monitor V2 se fija
+    en runtime (venta::enable_high_dpi_awareness, primera linea de wWinMain).
+    Declararla en el manifiesto haria fallar esa llamada con ERROR_ACCESS_DENIED.
+  -->
+  <assemblyIdentity type="win32" name="Unified" version="1.0.0.0"/>
+  <trustInfo xmlns="urn:schemas-microsoft-com:asm.v3">
+    <security>
+      <requestedPrivileges>
+        <requestedExecutionLevel level="asInvoker" uiAccess="false"/>
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentAssembly>
+      <assemblyIdentity type="win32" name="Microsoft.Windows.Common-Controls"
+        version="6.0.0.0" processorArchitecture="*"
+        publicKeyToken="6595b64144ccf1df" language="*"/>
+    </dependentAssembly>
+  </dependency>
+</assembly>

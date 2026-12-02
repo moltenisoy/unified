@@ -1,0 +1,19 @@
+﻿#include <windows.h>
+#include "captura_resources.h"
+
+#pragma code_page(65001)
+
+
+IDD_HOTKEY DIALOGEX 0, 0, 260, 124
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_CAPTION | WS_SYSMENU
+EXSTYLE WS_EX_DLGMODALFRAME
+CAPTION "Cambiar combinación de teclas"
+FONT 9, "Segoe UI", 400, 0, 0x1
+BEGIN
+    LTEXT           "Presioná la primera tecla: Ctrl, Alt o Shift.", IDC_HOTKEY_PROMPT, 12, 12, 236, 16
+    CONTROL         "", IDC_KEY_MODIFIER, "Static", SS_CENTER | SS_CENTERIMAGE | WS_BORDER, 56, 34, 68, 26
+    LTEXT           "+", -1, 128, 42, 10, 12, SS_CENTER
+    CONTROL         "", IDC_KEY_MAIN, "Static", SS_CENTER | SS_CENTERIMAGE | WS_BORDER, 140, 34, 68, 26
+    LTEXT           "Esc para cancelar.", IDC_HOTKEY_HINT, 12, 68, 236, 12
+    PUSHBUTTON      "Cancelar", IDCANCEL, 100, 94, 60, 16
+END

@@ -1,0 +1,41 @@
+# Build output
+build/
+build-vs/
+_build/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Binaries and compiler artifacts
+*.exe
+*.dll
+*.lib
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.idb
+*.iobj
+*.ipdb
+*.log
+
+# IDE / CMake generated projects
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.vcxproj.*
+CMakeUserPresets.json
+
+# OS metadata
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local scratch (screenshots, scripts, temporary builds)
+_tools/
+dist/

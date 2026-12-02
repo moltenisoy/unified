@@ -1,0 +1,13 @@
+# max_files_display: maximo de archivos visibles (1-500)
+# run_in_background: true = ocultar en vez de salir; el refresco sigue activo
+# refresh_interval_seconds: intervalo de refresco automatico (10-86400)
+# show_location: true = mostrar la ruta del archivo bajo el nombre
+# hold_duration: segundos de pulsacion del boton central para abrir (0.25-2.0)
+# hotkey_modifiers / hotkey_virtual_key: atajo opcional para mostrar (0 = sin atajo)
+max_files_display=30
+run_in_background=false
+refresh_interval_seconds=300
+show_location=false
+hold_duration=1.0
+hotkey_modifiers=0
+hotkey_virtual_key=0
