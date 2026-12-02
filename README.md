@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <img src="docs/assets/banner.png" alt="Unified — Tu escritorio, en modo Vice" width="100%">
 </p>
 
@@ -78,7 +78,7 @@ Puedes editar los archivos a mano; la interfaz los lee al abrir y los reescribe 
 
 ## Compilar desde el código
 
-Requisitos: **Visual Studio 2022** (Build Tools basta) con la carga de trabajo *Desarrollo para el escritorio con C++*, Windows 10/11 SDK y **CMake 3.20+**.
+Requisitos: **Visual Studio 2022** (Build Tools basta) con la carga de trabajo *Desarrollo para el escritorio con C++*, Windows 10/11 SDK y **CMake 3.21+**.
 
 ```powershell
 cmake -S . -B build -G "Visual Studio 17 2022" -A x64

@@ -1,4 +1,4 @@
-# Compilar
+﻿# Compilar
 
 ## Requisitos
 
@@ -7,7 +7,7 @@
 | Windows | 10 (1809+) o 11, x64 |
 | Visual Studio / Build Tools | 2022 con *Desarrollo para el escritorio con C++* |
 | Windows SDK | 10.0.22000 o superior (probado con 10.0.26100) |
-| CMake | 3.20 o superior |
+| CMake | 3.21 o superior |
 
 No se necesita Qt, vcpkg, MSYS2 ni ninguna dependencia de terceros: todo el
 código usa la API de Windows y las librerías del SDK.
