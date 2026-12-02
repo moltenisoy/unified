@@ -53,9 +53,9 @@ manifiesto es un recurso propio y no debe duplicarse.
 
 ## Compilación en CI
 
-El flujo [`.github/workflows/build.yml`](../.github/workflows/build.yml)
-compila en `windows-latest` con el generador de Visual Studio y publica el
-artefacto `Unified-win64`. No requiere secretos.
+Este repositorio se compila y verifica localmente con los comandos de arriba.
+No se incluye un workflow de GitHub Actions: el proyecto no necesita secretos ni
+servicios externos. Si haces un fork, puedes añadir el workflow que prefieras.
 
 ## Problemas frecuentes
 

@@ -7,7 +7,6 @@
   <img alt="C++17" src="https://img.shields.io/badge/C%2B%2B-17-00599C?style=flat-square&logo=cplusplus&logoColor=white">
   <img alt="Win32 nativo" src="https://img.shields.io/badge/Win32-nativo-FF2D78?style=flat-square">
   <img alt="Licencia MIT" src="https://img.shields.io/badge/licencia-MIT-FF8A3D?style=flat-square">
-  <img alt="Build" src="https://github.com/moltenisoy/unified/actions/workflows/build.yml/badge.svg">
 </p>
 
 <h1 align="center">Unified</h1>

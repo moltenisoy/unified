@@ -27,7 +27,7 @@ Primera edición lista para producción y distribución.
 - **Configurador unificado** con cinco secciones y dos estilos visuales:
   *Vice* (atardecer neón) y *Windows 11* (claro/oscuro).
 - **Arranque con Windows** mediante `HKCU\...\Run`, sin servicios.
-- Documentación completa, CI de compilación y presets de CMake.
+- Documentación completa y presets de CMake.
 
 ### Corregido
 
